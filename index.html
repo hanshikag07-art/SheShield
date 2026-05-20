@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        SheShield | Women Safety System
+    </title>
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Loader -->
+
+    <div class="loader"
+        id="loader">
+
+        <div class="spinner"></div>
+
+    </div>
+
+
+    <!-- Background Animation -->
+
+    <div class="bg-animation">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo">
+
+            SheShield
+
+        </div>
+
+        <ul id="navLinks">
+
+            <li>
+                <a href="#home">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#features">
+                    Features
+                </a>
+            </li>
+
+            <li>
+                <a href="#safety">
+                    Safety
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- Hamburger -->
+
+        <div class="menu-toggle"
+            id="menuToggle">
+
+            ☰
+
+        </div>
+
+        <!-- Theme Toggle -->
+
+        <button id="themeToggle">
+
+            🌙
+
+        </button>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero"
+        id="home">
+
+        <div class="hero-content">
+
+            <h1>
+
+                Your Safety <br>
+                Our Responsibility
+
+            </h1>
+
+            <p>
+
+                Advanced women safety system
+                with instant SOS alerts,
+                live location tracking,
+                and emergency support.
+
+            </p>
+
+            <button id="sosBtn">
+
+                Send Emergency SOS
+
+            </button>
+
+
+            <button id="voiceBtn">
+
+                🎤 Activate Voice Alert
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES SECTION -->
+
+    <section class="features"
+        id="features">
+
+        <!-- Card 1 -->
+
+        <div class="card hidden">
+
+            <h2>
+                🚨 SOS Alert
+            </h2>
+
+            <p>
+
+                Instantly send emergency
+                alerts to trusted contacts.
+
+            </p>
+
+        </div>
+
+
+        <!-- Card 2 -->
+
+        <div class="card hidden">
+
+            <h2>
+                📍 Live Tracking
+            </h2>
+
+            <p>
+
+                Share your real-time
+                location during emergencies.
+
+            </p>
+
+        </div>
+
+
+        <!-- Card 3 -->
+
+        <div class="card hidden">
+
+            <h2>
+                📞 Emergency Help
+            </h2>
+
+            <p>
+
+                Quick access to emergency
+                support services.
+
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOCATION SECTION -->
+
+    <!-- SOS History -->
+
+<section class="history-section">
+
+    <h1>
+        🚨 SOS History
+    </h1>
+
+    <div id="historyBox">
+
+        No emergency alerts yet.
+
+    </div>
+
+</section>
+
+    <section class="location-section">
+
+        <h1>
+
+            📍 Live Location Tracker
+
+        </h1>
+
+        <p id="locationText">
+
+            Click below to access
+            your live location.
+
+        </p>
+
+        <button id="locationBtn">
+
+            Get Live Location
+
+        </button>
+
+    </section>
+
+
+    <!-- SAFETY TIPS -->
+
+    <section class="tips-section"
+        id="safety">
+
+        <h1>
+
+            🛡️ Safety Tips
+
+        </h1>
+
+        <div class="tips-container">
+
+            <!-- Tip 1 -->
+
+            <div class="tip-card">
+
+                <h2>
+                    🚕 Safe Travel
+                </h2>
+
+                <p>
+
+                    Always share your
+                    location with trusted
+                    contacts.
+
+                </p>
+
+            </div>
+
+
+            <!-- Tip 2 -->
+
+            <div class="tip-card">
+
+                <h2>
+                    📱 Emergency Ready
+                </h2>
+
+                <p>
+
+                    Save emergency numbers
+                    on speed dial.
+
+                </p>
+
+            </div>
+
+
+            <!-- Tip 3 -->
+
+            <div class="tip-card">
+
+                <h2>
+                    🌙 Stay Alert
+                </h2>
+
+                <p>
+
+                    Avoid isolated places
+                    and stay aware of
+                    surroundings.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+
+    <section class="contact-section"
+        id="contact">
+
+        <h1>
+
+            📞 Contact Us
+
+        </h1>
+
+        <p>
+
+            Need help or support?
+            Reach out anytime.
+
+        </p>
+
+
+        <div class="contact-box">
+
+            <input type="text"
+                id="name"
+                placeholder="Enter Your Name">
+
+
+            <input type="email"
+                id="email"
+                placeholder="Enter Your Email">
+
+
+            <textarea id="message"
+                placeholder="Write Your Message"></textarea>
+
+
+            <button id="sendBtn">
+
+                Send Message
+
+            </button>
+
+
+            <p id="formMessage"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Emergency Contacts Section -->
+
+    <section class="contacts-section">
+
+        <h1>
+            🚨 Trusted Emergency Contacts
+        </h1>
+
+        <div class="contact-save-box">
+
+            <input type="text"
+                id="contactName"
+                placeholder="Enter Contact Name">
+
+            <input type="text"
+                id="contactRelation"
+                placeholder="Relation">
+
+            <input type="text"
+                id="contactPhone"
+                placeholder="Phone Number">
+
+            <button id="saveContactBtn">
+
+                Save Contact
+
+            </button>
+
+        </div>
+
+        <div id="savedContacts">
+
+        </div>
+
+    </section>
+
+
+    <!-- Nearby Safe Places -->
+
+    <section class="places-section">
+
+        <h1>
+            🏥 Nearby Safe Places
+        </h1>
+
+        <div class="places-container">
+
+            <!-- Police -->
+
+            <div class="place-card">
+
+                <h2>
+                    👮 Police Station
+                </h2>
+
+                <p>
+
+                    Hazratganj Police Station
+
+                </p>
+
+                <a href="https://www.google.com/maps/search/police+station"
+                    target="_blank">
+
+                    <button>
+
+                        View Location
+
+                    </button>
+
+                </a>
+
+            </div>
+
+
+            <!-- Hospital -->
+
+            <div class="place-card">
+
+                <h2>
+                    🏥 Hospital
+                </h2>
+
+                <p>
+
+                    City Care Hospital
+
+                </p>
+
+                <a href="https://www.google.com/maps/search/hospital"
+                    target="_blank">
+
+                    <button>
+
+                        View Location
+
+                    </button>
+
+                </a>
+
+            </div>
+
+
+            <!-- Pharmacy -->
+
+            <div class="place-card">
+
+                <h2>
+                    💊 Pharmacy
+                </h2>
+
+                <p>
+
+                    Apollo Pharmacy
+
+                </p>
+
+                <a href="https://www.google.com/maps/search/pharmacy"
+                    target="_blank">
+
+                    <button>
+
+                        View Location
+
+                    </button>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+
+            © 2026 SheShield |
+            Women Safety System
+
+        </p>
+
+    </footer>
+
+
+    <!-- SOS POPUP -->
+
+    <div class="popup"
+        id="popup">
+
+        <div class="popup-box">
+
+            <h2>
+
+                🚨 Emergency Alert
+
+            </h2>
+
+            <p id="popupText">
+
+                Sending emergency alert...
+
+            </p>
+
+            <button id="closePopup">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- BACK TO TOP BUTTON -->
+
+    <button id="topBtn">
+
+        ⬆
+
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
